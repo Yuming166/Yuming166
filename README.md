@@ -2,7 +2,7 @@
 
 senior undergrad @ Xi'an Jiaotong University ·  visiting student @ UC Berkeley EECS
 
-i'm into **signal processing, ML, NLP & robotics**.
+i'm into **Trustworthy AI, AI Safety, Multi-Agent Systems & Robotics**.
 
 this is my little corner of the internet where i share some of the projects, research & random stuff i've been working on :)
 
@@ -12,13 +12,11 @@ this is my little corner of the internet where i share some of the projects, res
 
 i'm currently an **RA @ Institute of Computing Technology, Chinese Academy of Sciences**, advised by **Prof. Xiang Ao**.
 
-i'm working on **trusted reasoning for LLMs & NLP** — exploring ways to make reasoning systems more reliable, adaptive & trustworthy.
-
 still trying to figure out a genuinely novel idea... but hey, that's research 😅
 
-before that, i was a **research intern @ Beijing Interstellar Glory Space Technology Co., Ltd.**, working on **autonomous guidance & control for reusable launch vehicle first-stage landing**.
+before that, i was a **GNC Research Intern @ i-Space (Beijing Interstellar Glory Space Technology) Co., Ltd.**, working on **autonomous guidance & control for reusable launch vehicle first-stage landing**.
 
-i've also worked on **Wi-Fi CSI-based human sensing & pose representation learning** @ Xi'an Jiaotong University as an independent student researcher, advised by **Prof. Haixia Bi**.
+i've also worked on **Wi-Fi CSI-based human sensing & pose representation learning** @ Xi'an Jiaotong University advised by **Prof. Haixia Bi**.
 
 ---
 
@@ -32,9 +30,7 @@ a few of them are here on GitHub — feel free to poke around!
 
 ### what i'm curious abt 👀
 
-**signals × learning × intelligence**
-
-i'm especially interested in problems where signal processing & ML come together to build smarter, more reliable systems.
+i'm especially interested in problems where intelligent systems & agents come together to build smarter, more reliable systems.
 
 always down to chat abt research, projects, random ideas, or anything in between.
 
