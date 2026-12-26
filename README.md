@@ -1,6 +1,6 @@
 # hey, i'm Yuming 👋
 
-senior undergrad @ Xi'an Jiaotong University ·  visiting student @ UC Berkeley EECS
+senior undergrad @ Xi'an Jiaotong University · former visiting student @ UC Berkeley EECS
 
 i'm into **Trustworthy AI, AI Safety, Multi-Agent Systems & Robotics**.
 
